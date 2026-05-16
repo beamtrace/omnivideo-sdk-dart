@@ -1,0 +1,22 @@
+name: omnivideo_sdk
+description: "Omni Video Dart SDK — generate video and image content with the Gemini Omni Video series of models."
+version: 0.1.0
+homepage: https://omnivideo.net/
+repository: https://github.com/beamtrace/omnivideo-sdk-dart
+documentation: https://omnivideo.net/api-docs
+
+topics:
+  - ai
+  - video
+  - image
+  - omnivideo
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  http: ^1.2.0
+
+dev_dependencies:
+  test: ^1.24.0
+  lints: ^4.0.0
